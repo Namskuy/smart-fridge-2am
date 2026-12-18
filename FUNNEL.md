@@ -14,3 +14,27 @@ visits before the report, so Dad was already losing. Runner-up:
 lasagna/restraining-order/Mum; third: pickle timeline.
 Dimension beaten: consequence + callback (fourth opening explained by
 visit two), named person, exact time.
+
+## V2 — tier-check 2026-12-19 01:15 WIB
+
+V1 finished R1 rank 687/4416 (score 596.725), outside top-10 reward.
+Diagnosis: the opening was a log label, Dad never acted or lied on
+screen, "started judging him" repeated the title without naming the
+shameful act, and the secret stayed secret — the group-chat message
+changed nothing. Antigravity retested once this run: 429, reset
+~70h52m — no Antigravity verdict; judging is mine vs brief +
+WINNER-PATTERNS, recorded honestly.
+
+V2 funnel (30 candidates, control included) selected a complicit
+fridge: Gary whispers 'just water', eats three slices of Mum's
+cheesecake in his socks, blames Biscuit, and the fridge resigns as
+his alibi in front of the family. Pairwise both orders vs v1: v2
+wins punchline timing (last five words), 2 AM specificity (Gary,
+three slices, socks, Biscuit), originality and consequence (Gary
+exposed, Mum informed, Biscuit cleared). Independent Verifier PASS
+(157 chars, gate 1-180, one sentence).
+
+Selected v2 (157 chars):
+Family, fourth opening at 2:09 AM: Gary whispered 'just water,' ate
+three slices of Mum's cheesecake in his socks, then blamed
+Biscuit—I resign as his alibi.
