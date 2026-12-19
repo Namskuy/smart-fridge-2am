@@ -38,3 +38,14 @@ Selected v2 (157 chars):
 Family, fourth opening at 2:09 AM: Gary whispered 'just water,' ate
 three slices of Mum's cheesecake in his socks, then blamed
 Biscuit—I resign as his alibi.
+
+## V3 tier-check 21:15 WIB 19 Des 2026
+V2 hasil R2 1359/5108 (regresi dari v1 687/4416): terlalu
+terbangun, fridge hanya resign meta, beat salahkan anjing
+familiar. V3 (133 char) memulihkan skeleton v1 — fridge sudah
+bertindak menyembunyikan cheesecake di balik spinach — dan
+memperbaiki kelemahan v1 ("started judging him" abstrak) jadi
+kebohongan terkuotasi 'just looking' dibantah artefak fisik
+"with a fork" di tiga kata terakhir. Funnel 18 + kontrol v1/v2,
+pairwise dua urutan, Verifier independen PASS. Kontrol jauh
+luar top-10. Antigravity 429, tanpa verdict, dicatat jujur.
